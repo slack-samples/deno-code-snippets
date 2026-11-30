@@ -53,7 +53,7 @@ import CanvasCopyWorkflow from "./Canvases/workflows/copy_canvas.ts";
 export default Manifest({
   name: "deno-code-snippets",
   description: "A collection of Slack's next-gen platform feature demos",
-  icon: "assets/default_new_app_icon.png",
+  icon: "assets/icon.png",
   workflows: [
     ChannelMessageWorkflow,
     EphemeralMessageWorkflow,
